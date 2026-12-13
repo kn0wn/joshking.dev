@@ -1,4 +1,4 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
-  "ignorePatterns": ["dist/**", ".vercel/**", "node_modules/**", ".astro/**", "bun.lock"]
+  "ignorePatterns": [".agents/**", ".claude/**", ".context/**", "bun.lock", "skills-lock.json"]
 }

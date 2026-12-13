@@ -1,0 +1,264 @@
+{
+  "skills": {
+    "blast-radius": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "5868d12c93574e58072d682ef48f90c42812e56a79c62b3672965efe178f613d",
+      "skillPath": "skills/blast-radius/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "code-style": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "c4ad9f9729874069a4740628c3823617d68974c4877b923be5e51700b24d8030",
+      "skillPath": "skills/code-style/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "commit-messages": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "77c2e571a804a9dab0de1428830e95a48ffe0affbb83933ca27811efaf4a61ab",
+      "skillPath": "skills/commit-messages/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "diagnosing-bugs": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "3aad7963b2b8b72f232b5e68915b0da01a22c076ed728e8b79092d04df1d9227",
+      "skillPath": "skills/diagnosing-bugs/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "domain-modeling": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "3e524a6e86ba588bb97d43499596c2cc2cfb785d03b1b2962b3a3f6d284c1a82",
+      "skillPath": "skills/domain-modeling/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "8dfaf59e7e3197274733cd67e7837a13b63e3af44cf11666818d2e2d70598d4c",
+      "skillPath": "skills/effect/effect/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-adoption": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "ee4114fe04480558826c0d47d69b86296b2fbb5a8594b1494e49f58886f6c3aa",
+      "skillPath": "skills/effect/effect-adoption/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-concurrency": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "cf0f9947da0589d215cc7c3865a6e894e78a27151c81ac37c54a1031ed00d7f2",
+      "skillPath": "skills/effect/effect-concurrency/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-data": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "2344aa62509bb8e670b95a99946b20ff00d40ad011b8fa8442eafd91661accd9",
+      "skillPath": "skills/effect/effect-data/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-errors": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "44a7fc45a56c3e5295ba3570c38d1f246ddc03c72b155d0719e2becf07895dae",
+      "skillPath": "skills/effect/effect-errors/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-observability": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "7ab3639faa39904072b36fb3aa22610655373c2d1a0ae4ca6bd8fe040a384093",
+      "skillPath": "skills/effect/effect-observability/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-schema": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "9c6b0a70840dfcdd2ad53dfa9c0e3f8fbb66c529f1a765554efffa48911460db",
+      "skillPath": "skills/effect/effect-schema/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-services": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "33e60509dc13a0d50ed9767c3c7237883ced11a3a3af1a491c5b6cb8087d7b00",
+      "skillPath": "skills/effect/effect-services/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-streams": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "5d767fd417ac4c76ce8cfb8e921631059874dbb4e833020b7007b47640130160",
+      "skillPath": "skills/effect/effect-streams/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-testing": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "5b6bfa541040acf96d9237ee8e55b6ca2a39dda6379816b07735e7361ba210e5",
+      "skillPath": "skills/effect/effect-testing/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "effect-v3-to-v4": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "b6756c1c3e8fe7481437dd9ea9444eff27d02bdf36e1efe7f404ea74dcb6f7e3",
+      "skillPath": "skills/effect/effect-v3-to-v4/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "evidence-discipline": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "689a813f7d8fe12b9023bb9eca398d2627a46f98327620bb0b8f0e840724db93",
+      "skillPath": "skills/evidence-discipline/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "grill-with-docs": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "3d57f99c07d7be4215bc2098c600c7bdc5262766e976d98687f946bb21277865",
+      "skillPath": "skills/grill-with-docs/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "79820327f27b413f17db3aba4bec0a926cfe6f0a60d8bbbe59251641067d43ba",
+      "skillPath": "skills/grilling/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "linear-comment": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "cee7fd1b5ada286533b7f22e2d9d08f26cc3344eee05713c6dbcbb021a2b4564",
+      "skillPath": "skills/linear-comment/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "linear-status-update": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "d8b8b044c2c0f7029142d70979fa4bfd5972e9d58133d9fa45eceb70fc3bd07e",
+      "skillPath": "skills/linear-status-update/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "linear-ticket": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "6ee969384b585a82781eaaa48811a1e37f9b590335f53f2b2363ec3800f96b55",
+      "skillPath": "skills/linear-ticket/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "prototype": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "e4833ae0fd3be614977bc902042fda69ab82ed9b74cacc82316d5d357b56c37f",
+      "skillPath": "skills/prototype/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "prove-it-works": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "3281a4274da4cbde95a3c8cae4a273f29ce3af0aaa7e5683e7e3089fe9cecd2b",
+      "skillPath": "skills/prove-it-works/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "prune-tests": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "19829d196fab40cda2c10f4695d8de08ba30d43f3073af63f5b8f1d97ce344ac",
+      "skillPath": "skills/prune-tests/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "pull-requests": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "a6189d823068c01cc9ff33deef578fab92ed1aa58b41dcd4236751c37824b8aa",
+      "skillPath": "skills/pull-requests/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "reflect": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "1dc43b7c9178e52d0472b7a894fe710ee601459bc1bbdb24da8a327ec352cdc8",
+      "skillPath": "skills/reflect/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "research": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "3c0329a7bab300b3699db382a9e5843888fb58c32e26f56fa4853d2368107ede",
+      "skillPath": "skills/research/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "retro": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "2b475309538bd7b6f0ad14dac872448cc240a6e809eb3f1b6b8135a4c3ebcefc",
+      "skillPath": "skills/retro/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "show-me-your-work": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "6d86b5a86de62d22712c9692639f4e8b86194939fbc404d1d089fcb7b1e85e6a",
+      "skillPath": "skills/show-me-your-work/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "technical-writing": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "de55d667e020948e0b1f68483a2340982be1574eca5a0a05ae1b3dcd9cdb86ac",
+      "skillPath": "skills/technical-writing/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "1e6167a52dd08e5660f5c4ea8a21a7a29a3781505103de8da47544100ae34be9",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "untangle-codebase": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "2872cc7a2aa0a441608d19a501b872394f1119da6a4aeb86c80f0090f2f02e03",
+      "skillPath": "skills/untangle-codebase/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "upgrading-dependencies": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "4bc3540741210e255ba9cfc30e50130ad1324960401872af53c7af02c786ea17",
+      "skillPath": "skills/upgrading-dependencies/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "wayfinder": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "711bf2045cd69d7ea6721392d3bb6127e318790462050fa5d4ca7de82b4772a8",
+      "skillPath": "skills/wayfinder/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "writing-for-agents": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "11ef23b978c80bd573394864ddbb6b03f829bd43ae54adb275f9ce0ac74aa8ba",
+      "skillPath": "skills/writing-for-agents/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    },
+    "writing-tests": {
+      "commit": "bedc5f984e23769f62e865f39ffb3f2550fb8bb8",
+      "computedHash": "0ab92b0e46f9e0ab72ee451083eeba7ab50c3c05b34e0296de2e181c0806de98",
+      "skillPath": "skills/writing-tests/SKILL.md",
+      "source": "andabove/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

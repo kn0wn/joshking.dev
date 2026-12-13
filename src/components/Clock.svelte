@@ -4,15 +4,11 @@
   let time = $state("");
 
   onMount(() => {
-    const pad = (n: number) => String(n).padStart(2, "0");
-    const tick = () => {
-      const d = new Date();
-      time = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
-    };
+    const tick = () => (time = new Date().toLocaleTimeString("en-GB"));
     tick();
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
   });
 </script>
 
-<p class="text-xl tabular-nums text-right sm:text-left">{time}</p>
+<p class="text-right text-xl tabular-nums sm:text-left">{time}</p>

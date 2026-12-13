@@ -1,20 +1,17 @@
 ---
-import "unfonts.css";
-import FontPreloadLinks from "../components/FontPreloadLinks.astro";
-import Navigation from "../components/Navigation.astro";
+import "../styles/global.css";
+import { Font } from "astro:assets";
 import SpeedInsights from "@vercel/speed-insights/astro";
+import Navigation from "../components/Navigation.astro";
+import Link from "../components/Link.astro";
 import { SITE } from "../lib/site";
-import { withSiteRef } from "../lib/external-ref";
-
-interface Props {
-  title?: string;
-  description?: string;
-}
-
-const { title = SITE.title, description = SITE.description } = Astro.props;
+import { CONTACTS } from "../lib/contacts";
+import { WORK_ITEMS } from "../lib/work-items";
+import { HOME } from "../lib/home";
 
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const ogImage = new URL(SITE.ogImagePath, SITE.url).href;
+const ogImage = new URL(SITE.og.path, SITE.url).href;
+const [currentJob] = WORK_ITEMS;
 
 const websiteLd = {
   "@context": "https://schema.org",
@@ -27,9 +24,9 @@ const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: SITE.name,
-  jobTitle: "Technical architect",
+  jobTitle: SITE.role,
   url: SITE.url,
-  sameAs: [SITE.github, SITE.linkedin],
+  sameAs: CONTACTS.map((contact) => contact.url),
   knowsAbout: [
     "product engineering",
     "spatial computing",
@@ -38,8 +35,8 @@ const personLd = {
   ],
   worksFor: {
     "@type": "Organization",
-    name: "&above",
-    url: "https://andabove.com",
+    name: currentJob.company,
+    url: currentJob.website,
   },
 };
 ---
@@ -49,38 +46,35 @@ const personLd = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
-    <FontPreloadLinks />
+    <link rel="sitemap" href={SITE.sitemapPath} />
+    <Font cssVariable="--font-geist" preload />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#00308f" />
+    <meta name="theme-color" content={SITE.themeColor} />
     <meta name="generator" content={Astro.generator} />
 
-    <title>{title}</title>
-    <meta name="description" content={description} />
+    <title>{SITE.title}</title>
+    <meta name="description" content={SITE.description} />
     <link rel="canonical" href={canonical} />
 
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={SITE.title} />
+    <meta property="og:description" content={SITE.description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content={String(SITE.ogImageWidth)} />
-    <meta property="og:image:height" content={String(SITE.ogImageHeight)} />
-    <meta property="og:image:alt" content={SITE.ogImageAlt} />
+    <meta property="og:image:width" content={String(SITE.og.width)} />
+    <meta property="og:image:height" content={String(SITE.og.height)} />
+    <meta property="og:image:alt" content={SITE.og.alt} />
     <meta property="og:site_name" content={SITE.name} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content={SITE.title} />
+    <meta name="twitter:description" content={SITE.description} />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={SITE.ogImageAlt} />
+    <meta name="twitter:image:alt" content={SITE.og.alt} />
 
-    <script
-      type="application/ld+json"
-      set:html={JSON.stringify(websiteLd)}
-    />
+    <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
 
     <script
@@ -90,11 +84,8 @@ const personLd = {
       defer
     ></script>
   </head>
-  <body
-    class="py-8 font-sans selection:bg-blue-500/50"
-    style="-webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;"
-  >
-    <div class="container mx-auto max-w-screen-md">
+  <body class="py-8 font-sans selection:bg-blue-500/50">
+    <div class="container mx-auto max-w-3xl">
       <header>
         <Navigation />
       </header>
@@ -103,34 +94,14 @@ const personLd = {
         <p
           class="text-xs text-grey"
           data-sd-animate
-          style="--sd-animation:sd-slideUp;--sd-duration:400ms;--sd-easing:ease;--sd-delay:3200ms"
+          style={`--sd-duration:${HOME.footer.durationMs}ms;--sd-delay:${HOME.footer.delayMs}ms`}
         >
-          Built with
-          <a
-            target="_blank"
-            rel="noopener noreferrer"
-            href={withSiteRef("https://astro.build")}
-            class="text-blue-500">Astro</a
-          >. Font
-          <a
-            target="_blank"
-            rel="noopener noreferrer"
-            href={withSiteRef("https://vercel.com/font")}
-            class="text-blue-500">Geist</a
-          >. Deployed on
-          <a
-            target="_blank"
-            rel="noopener noreferrer"
-            href={withSiteRef("https://vercel.com")}
-            class="text-blue-500">Vercel</a
-          >.
+          Built with <Link href="https://astro.build">Astro</Link>. Font{" "}
+          <Link href="https://vercel.com/font">Geist</Link>. Deployed on{" "}
+          <Link href="https://vercel.com">Vercel</Link>.
         </p>
       </footer>
       <SpeedInsights />
     </div>
   </body>
 </html>
-
-<style is:global>
-  @import "../styles/global.css";
-</style>
