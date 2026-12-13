@@ -1,54 +1,14 @@
 ---
 import SdText from "../SdText.astro";
-import {
-  countWords,
-  createStreamCursor,
-  type StreamConfig,
-} from "../../lib/stream";
+import { HOME } from "../../lib/home";
 
-interface Props {
-  startIndex?: number;
-  streamConfig: StreamConfig;
-}
-
-const { startIndex = 0, streamConfig } = Astro.props;
-
-const LABEL = "Who.";
-const HEADLINE = "Technical architect.";
-const BODY = "Based in London, United Kingdom.";
-
-const wLabel = countWords(LABEL);
-const wHeadline = countWords(HEADLINE);
-const wBody = countWords(BODY);
-
-const stream = createStreamCursor(startIndex);
-const labelStart = stream.next(wLabel);
-const headlineStart = stream.next(wHeadline);
-const bodyStart = stream.next(wBody);
+const { label, headline, body } = HOME.who;
 ---
 
-<section class="mb-4 sm:mb-0" aria-labelledby="who-heading">
-  <h2 id="who-heading" class="sr-only">Who</h2>
-  <SdText
-    text={LABEL}
-    tag="p"
-    class="text-sm text-grey mb-2"
-    startIndex={labelStart}
-    streamConfig={streamConfig}
-  />
-  <div class="space-y-2 min-w-0">
-    <SdText
-      text={HEADLINE}
-      tag="h1"
-      class="text-blue-500"
-      startIndex={headlineStart}
-      streamConfig={streamConfig}
-    />
-    <SdText
-      text={BODY}
-      tag="p"
-      startIndex={bodyStart}
-      streamConfig={streamConfig}
-    />
+<section class="mb-4 sm:mb-0">
+  <SdText tokens={label} tag="h2" class="mb-2 text-sm text-grey" />
+  <div class="min-w-0 space-y-2">
+    <SdText tokens={headline} tag="h1" class="text-blue-500" />
+    <SdText tokens={body} tag="p" />
   </div>
 </section>
